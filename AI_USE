@@ -1,0 +1,16 @@
+AI USAGE DOCUMENTATION
+
+AI TOOL USED
+Lovable AI
+
+PURPOSE
+I used Lovable AI to create the frontend interface for my Grade Checker application.
+
+PROMPTS USED
+Prompt 1: I asked Lovable to build a modern, responsive Grade Checker web application with three course inputs, grade calculations,
+individual pass/fail results, average calculation and an overall result.
+
+Prompt 2: I used follow-up prompts to improve the layout and the color of the web application and also made sure it wasn;t in JavaScript
+
+TESTING
+I tested different scores, including valid scores, boundary values and invalid scores, to check that the application worked correctly.
