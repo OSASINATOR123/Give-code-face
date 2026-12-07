@@ -1,0 +1,34 @@
+START
+
+INPUT course1
+INPUT course2
+INPUT course3
+
+IF course1 and course2 and course3
+   are all between 0 an 100 THEN
+
+   CALCULATE average
+
+   DETERMINE grade for course1
+   DETERMINE grade for course2
+   DETERMINE grade for course3
+
+   DETERMINE pass/fail for each course
+
+IF average >= 50 THEN
+   overall_result = PASS
+
+ELSE
+    overall_result = FAIL
+ENDIF
+
+DISPLAY all grades
+DISPLAY individual results
+DISPLAY average
+DISPLAY overall_result
+
+ELSE
+    DISPLAY "Invalid score enetered"
+ENDIF
+
+END
